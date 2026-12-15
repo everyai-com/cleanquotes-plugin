@@ -1,0 +1,14 @@
+{
+  "name": "cleanquotes",
+  "description": "CleanQuotes: Plan house cleaning costs.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "cleanquotes",
+      "source": "./",
+      "description": "Plan house cleaning costs: estimate cleaning cost, compare cleaning frequencies, compare cleaner quotes, schedule cleanings, build cleaning checklist, draft quote request."
+    }
+  ]
+}

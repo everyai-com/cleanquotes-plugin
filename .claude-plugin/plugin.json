@@ -1,0 +1,32 @@
+{
+  "name": "cleanquotes",
+  "version": "1.0.0",
+  "description": "Plan house cleaning costs: estimate cleaning cost, compare cleaning frequencies, compare cleaner quotes, schedule cleanings, build cleaning checklist, draft quote request.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://clean-quotes.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/cleanquotes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "build",
+    "checklist",
+    "cleaner",
+    "cleaning",
+    "cleanings",
+    "compare",
+    "cost",
+    "draft",
+    "estimate",
+    "frequencies",
+    "quote",
+    "quotes",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "CleanQuotes",
+  "documentationUrl": "https://clean-quotes.magicteams.ai/",
+  "supportUrl": "https://clean-quotes.magicteams.ai/support",
+  "privacyPolicyUrl": "https://clean-quotes.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://clean-quotes.magicteams.ai/terms"
+}

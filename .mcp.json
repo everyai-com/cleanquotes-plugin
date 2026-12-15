@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cleanquotes": {
+      "type": "http",
+      "url": "https://clean-quotes.magicteams.ai/mcp"
+    }
+  }
+}
