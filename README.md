@@ -4,14 +4,8 @@ Plan house cleaning costs. A Claude plugin by Magicteams AI that connects the Cl
 
 Tools: Estimate cleaning cost, Compare cleaning frequencies, Compare cleaner quotes, Schedule cleanings, Build cleaning checklist, Draft quote request.
 
-- Website: https://clean-quotes.magicteams.ai/
-- Privacy: https://clean-quotes.magicteams.ai/privacy
-- Terms: https://clean-quotes.magicteams.ai/terms
-- Support: https://clean-quotes.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/cleanquotes-plugin
-/plugin install cleanquotes@cleanquotes
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
